@@ -1,0 +1,4 @@
+interface:
+  display_name: "QQ 音乐歌单搬家"
+  short_description: "让 agent 从 QQ 音乐找到歌单、导入 Apple Music 并核对结果"
+  default_prompt: "用 $migrate-qq-music 把我的 QQ 音乐歌单迁到 Apple Music，登录时叫我。"

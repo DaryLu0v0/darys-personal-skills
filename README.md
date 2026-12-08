@@ -12,6 +12,7 @@ public; personal records and runtime configuration belong in private local stora
 | [Scientific review tool](overleaf-related/tex-grammarly-reviewer/) | `scientific-tex-reviewer` skill and `tex-review` CLI for source-preserving manuscript review | [Setup and tests](overleaf-related/tex-grammarly-reviewer/README.md) |
 | [overleaf-related/](overleaf-related/) | Scientific LaTeX review, Grammarly-assisted analysis and supervised Overleaf review-panel workflows | [Guide](overleaf-related/README.md) |
 | [codex-pet-ping/](codex-pet-ping/) | Windows Need Vision questions answered by the desktop pet; built on [lolPing](https://github.com/darrenprx/lolPing), with inspiration from [super-ping](https://github.com/norvancc/super-ping) | [Guide](codex-pet-ping/README.md) |
+| [QQ Music to Apple Music](.agents/skills/migrate-qq-music/) | Local agent-operated playlist migration, recording matching and destination verification | [Workflow](.agents/skills/migrate-qq-music/SKILL.md) · [Sources and attribution](.agents/skills/migrate-qq-music/references/sources.md) |
 | [paper/](paper/) | Existing paper-library tooling | [Guide](paper/README.md) |
 
 Each component keeps its instructions, references, implementation and tests together
